@@ -1,8 +1,12 @@
 {
   "schema": 1,
-  "version": "1.0.10",
+  "version": "1.0.11",
   "notes": [
-    "更新渠道迁移准备"
+    "游戏更新迁移至固定 HTTPS 地址。",
+    "安卓版继续在游戏后台下载更新。"
   ],
-  "downloads": {}
+  "downloads": {
+    "android": "/Lightrain9/empire-war-releases/releases/download/v1.0.11/empire-war-android.apk",
+    "windows": "/Lightrain9/empire-war-releases/releases/download/v1.0.11/empire-war-windows.exe"
+  }
 }
