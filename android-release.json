@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "version": "1.0.12",
+  "version": "1.0.13",
   "notes": [
-    "中等模式新增大地图，行动和国家资料可按需展开。"
+    "修复安卓窄横屏首页看不到最近战局地图缩略图的问题。"
   ],
   "downloads": {
-    "android": "/Lightrain9/empire-war-releases/releases/download/v1.0.12/empire-war-android.apk"
+    "android": "/Lightrain9/empire-war-releases/releases/download/v1.0.13/empire-war-android.apk"
   }
 }
