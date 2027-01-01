@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "version": "1.0.13",
+  "version": "1.0.14",
   "notes": [
-    "修复安卓窄横屏首页看不到最近战局地图缩略图的问题。"
+    "下载完成后可在游戏的版本更新页面直接点击「安装更新」。"
   ],
   "downloads": {
-    "android": "/Lightrain9/empire-war-releases/releases/download/v1.0.13/empire-war-android.apk"
+    "android": "/Lightrain9/empire-war-releases/releases/download/v1.0.14/empire-war-android.apk"
   }
 }
