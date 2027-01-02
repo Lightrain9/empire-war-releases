@@ -1,12 +1,11 @@
 {
   "schema": 1,
-  "version": "1.0.11",
+  "version": "1.0.15",
   "notes": [
-    "游戏更新迁移至固定 HTTPS 地址。",
-    "安卓版继续在游戏后台下载更新。"
+    "中等模式军工显示实际本币扣款，超额兑金引发通胀并推高装备价格。",
+    "首页最近战局恢复简单模式的地图缩略图，旗帜置于地图上方。"
   ],
   "downloads": {
-    "android": "/Lightrain9/empire-war-releases/releases/download/v1.0.11/empire-war-android.apk",
-    "windows": "/Lightrain9/empire-war-releases/releases/download/v1.0.11/empire-war-windows.exe"
+    "windows": "/Lightrain9/empire-war-releases/releases/download/v1.0.15/empire-war-windows.exe"
   }
 }
